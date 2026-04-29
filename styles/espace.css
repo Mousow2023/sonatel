@@ -1,0 +1,59 @@
+/* ESPACE FOURNISSEUR SPECIFIC STYLES */
+
+.supplier-intro {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333333;
+    margin-bottom: 40px;
+    max-width: 1000px;
+}
+
+.supplier-hero {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.supplier-hero img {
+    width: 100%;
+    height: 500px; /* Fixed height to match the professional look */
+    object-fit: cover; /* This ensures the image doesn't stretch weirdly */
+    border-radius: 4px;
+}
+
+/* THE GREY PORTAL BOX */
+.portal-box {
+    background-color: #f6f6f6;
+    padding: 60px;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    border-left: 8px solid #ff7900; /* The signature Orange accent */
+}
+
+.portal-content h2 {
+    font-size: 32px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.portal-content p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+.portal-link {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 35px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.portal-link:hover {
+    background-color: #ff7900;
+}
